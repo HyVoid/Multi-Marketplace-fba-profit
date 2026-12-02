@@ -1,5 +1,3 @@
-[ 🌐 عربي ](README.ar.md) | [ 🇩🇪 Deutsch ](README.de.md) | [ 🇫🇷 Français ](README.fr.md) | [ 🇳🇱 Nederlands ](README.nl.md) | [ 🇪🇸 Español ](README.sp.md) | [ 🇬🇧 English ](README.md)
-
 # Amazon FBA Profit Calculator & Multi-Marketplace SKU Landed Cost Excel Template (US, CA, UK, AU)
 <img width="1920" height="790" alt="image" src="https://github.com/user-attachments/assets/258029bb-20ff-44d7-9d10-507e8333eaf3" />
 
